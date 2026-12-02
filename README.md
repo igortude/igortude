@@ -6,7 +6,7 @@
 
 ---
 
-Construo software que resolve problema real. Hoje curso o 3º semestre do Tecnólogo em Ciência de Dados (UNOPAR, formatura em dez/2028) e passo o tempo livre transformando rotina manual em sistema: extração de documentos, busca semântica, agentes e dashboards.
+Construo software que resolve problema real. Hoje curso o 3º semestre do Tecnólogo em Ciência de Dados (Anhanguera, formatura em dez/2028) e passo o tempo livre transformando rotina manual em sistema: extração de documentos, busca semântica, agentes e dashboards.
 
 Venho de outra carreira, com formação em Direito e em Educação Física. Trouxe de lá a parte que curso nenhum ensina: entender o problema antes de escrever a primeira linha.
 

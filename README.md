@@ -14,15 +14,15 @@ Venho de outra carreira, com formação em Direito e em Educação Física. Trou
 
 | Projeto | O que resolve | Stack |
 |---|---|---|
+| **[Lupa Forense](https://github.com/igortude/lupa-forense-showcase)** * | Triagem local de texto oculto, metadados e integridade em PDF e DOCX, com prévia marcada e relatório com SHA-256 | Python · PyMuPDF · Tkinter · PyInstaller |
 | **[minha-viagem-ideal](https://github.com/igortude/minha-viagem-ideal)** | Compara voos e ônibus pelo total da família, monta roteiro dia a dia e conversa por voz. Roda 100% local | Python · OpenAI/Whisper · Ollama · SQLite · OSM |
 | **[nolimits_bi](https://github.com/igortude/nolimits_bi)** | Churn e KPIs de uma academia: previsão de cancelamento, dashboard e assistente que traduz pergunta em SQL | Python · scikit-learn · Streamlit · LangChain |
-| **[itudeAgent](https://github.com/igortude/itudeAgent)** | Assistente de voz local que roteia comandos antes de chamar o LLM e aprende apps novos | Node.js · Express · Ollama · TTS |
+| **[itudeAgent](https://github.com/igortude/itudeAgent)** | Agente pessoal **em desenvolvimento**: voz, comandos locais antes do LLM e TTS offline | Node.js · Express · Ollama · TTS |
 | **[astrostudy](https://github.com/igortude/astrostudy)** | Classificação de risco de asteroides próximos da Terra a partir da API NeoWs (NASA) | Python · pandas · scikit-learn |
 | **[ArchitectAI](https://github.com/igortude/ArchitectAI)** | Analisa um repositório e recomenda modelo e estratégia de prompt para reduzir custo de tokens | TypeScript · Next.js · LLM |
 | **[vagas](https://github.com/igortude/vagas)** | Coleta, deduplica e organiza vagas; dashboard local para acompanhar candidaturas | Python · Playwright · SQLite |
 
-**Lupa Forense** — triagem de PDFs e DOCX: texto oculto, metadados e integridade por SHA-256. 100% offline, com testes automatizados e CI para Linux e Windows. Repositório privado; código disponível sob solicitação.
-
+<sub>* O código da Lupa Forense é privado; repositório público é a vitrine técnica, com telas, arquitetura e demonstração. Código disponível sob solicitação.</sub>
 ## Ferramentas
 
 Python · Pandas · scikit-learn · SQL (SQLite/PostgreSQL) · Streamlit · APIs REST · LangChain · Ollama / OpenAI / Whisper · PyMuPDF · Playwright · Node.js / Express · TypeScript / Next.js · Git e GitHub Actions · Linux

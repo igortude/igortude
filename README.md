@@ -22,7 +22,7 @@ Venho de outra carreira, com formação em Direito e em Educação Física. Trou
 | **[ArchitectAI](https://github.com/igortude/ArchitectAI)** | Analisa um repositório e recomenda modelo e estratégia de prompt para reduzir custo de tokens | TypeScript · Next.js · LLM |
 | **[vagas](https://github.com/igortude/vagas)** | Coleta, deduplica e organiza vagas; dashboard local para acompanhar candidaturas | Python · Playwright · SQLite |
 
-<sub>* O código da Lupa Forense é privado; repositório público é a vitrine técnica, com telas, arquitetura e demonstração. Código disponível sob solicitação.</sub>
+<sub>* O código da Lupa Forense é privado; o repositório público é a vitrine técnica, com telas, arquitetura e demonstração. Código disponível sob solicitação.</sub>
 ## Ferramentas
 
 Python · Pandas · scikit-learn · SQL (SQLite/PostgreSQL) · Streamlit · APIs REST · LangChain · Ollama / OpenAI / Whisper · PyMuPDF · Playwright · Node.js / Express · TypeScript / Next.js · Git e GitHub Actions · Linux
